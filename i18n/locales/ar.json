@@ -1,0 +1,66 @@
+{
+  "common": {
+    "appName": "نيو ستور",
+    "search": "بحث...",
+    "user": "الموظف"
+  },
+  "navigation": {
+    "pos": "نقطة البيع",
+    "inventory": "إدارة المخزن",
+    "procurement": "المشتريات",
+    "finance": "الحسابات والمالية",
+    "reports": "تقارير الأداء",
+    "settings": "الإعدادات"
+  },
+  "pos": {
+    "searchPlaceholder": "ابحث بالاسم أو امسح الباركود...",
+    "productName": "الصنف",
+    "quantity": "الكمية",
+    "price": "السعر",
+    "total": "الإجمالي",
+    "pay": "دفع وتأكيد الفاتورة",
+    "emptyCart": "السلة فارغة، ابدأ بإضافة أصناف"
+  },
+  "inventory": {
+    "title": "إدارة المخزن",
+    "addProduct": "إضافة صنف جديد",
+    "table": {
+      "name": "اسم الصنف",
+      "category": "الفئة",
+      "price": "السعر",
+      "stock": "الكمية",
+      "size": "المقاس",
+      "actions": "الإجراءات"
+    },
+    "stats": {
+      "totalItems": "إجمالي الأصناف",
+      "lowStock": "أصناف أوشكت على النفاد"
+    }
+  },
+  "procurement": {
+    "title": "المشتريات والطلبيات",
+    "newOrder": "إنشاء طلبية شراء",
+    "supplier": "المورد",
+    "orderDate": "تاريخ الطلبية",
+    "items": "الأصناف المطلوبة",
+    "totalCost": "إجمالي التكلفة",
+    "saveOrder": "حفظ واعتماد الطلبية",
+    "form": {
+      "selectSupplier": "اختر المورد",
+      "addItems": "إضافة أصناف للطلبية"
+    }
+  },
+  "finance": {
+    "title": "المالية والحسابات",
+    "cashDrawer": "النقدية بالخزينة",
+    "transferCash": "تحويل نقدية للدرج الرئيسي",
+    "transferAmount": "المبلغ المراد تحويله",
+    "confirmTransfer": "تأكيد التحويل",
+    "recentTransfers": "آخر التحويلات",
+    "customers": {
+      "title": "سجل العملاء",
+      "balance": "الرصيد المتبقي",
+      "collect": "تحصيل مبلغ"
+    }
+  }
+}
